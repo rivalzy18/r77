@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> RABBIT77 | Slot Cheat</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: #0d0d0d;
+color: #fff;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+.container {
+text-align: center;
+background: #1a1a1a;
+padding: 20px;
+border-radius: 15px;
+width: 90%;
+max-width: 420px;
+box-shadow: 0 0 20px rgba(0, 123, 255, 0.4); /* Blue shadow */
+}
+.logo {
+font-size: 30px;
+font-weight: bold;
+margin-bottom: 18px;
+background: linear-gradient(45deg, #00b0ff, #0091ea, #0077b6); /* Blue gradient */
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+text-shadow: 0 0 12px rgba(0, 123, 255, 0.6); /* Blue shadow */
+}
+input, button {
+width: 88%;
+padding: 10px;
+margin: 10px 0;
+border-radius: 8px;
+border: none;
+font-size: 14px;
+font-family: 'Poppins', sans-serif;
+}
+input {
+text-align: center;
+background: #111;
+color: #fff;
+border: 1px solid #333;
+}
+button {
+background: linear-gradient(45deg, #00b0ff, #0091ea); /* Blue gradient */
+color: #101010;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+box-shadow: 0 0 10px rgba(0, 123, 255, 0.6); /* Blue shadow */
+}
+button:hover:not(:disabled) { transform: scale(1.05); }
+button:disabled {
+background: #555;
+color: #aaa;
+cursor: not-allowed;
+box-shadow: none;
+}
+
+/* Cheat List */
+.cheats {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+margin: 12px auto;
+gap: 6px;
+width: 100%;
+}
+.cheat-item {
+display: flex;
+align-items: center;
+gap: 10px;
+font-size: 13px;
+cursor: pointer;
+padding: 8px 10px;
+width: 100%;
+border-radius: 6px;
+transition: background 0.3s, box-shadow 0.3s;
+}
+.cheat-item:nth-child(odd) { background: rgba(0, 123, 255, 0.05); }
+.cheat-item:nth-child(even) { background: rgba(0, 123, 255, 0.1); }
+.cheat-item input {
+appearance: none;
+width: 16px;
+height: 16px;
+border: 2px solid #00b0ff; /* Blue border */
+border-radius: 4px;
+cursor: pointer;
+position: relative;
+transition: all 0.3s;
+background: #111;
+}
+.cheat-item input:checked {
+border-color: #00b0ff; /* Blue checked border */
+background: #00b0ff; /* Blue checked background */
+box-shadow: 0 0 10px 1px rgba(0, 123, 255, 0.8); /* Blue shadow */
+}
+.cheat-item input:checked::after {
+content: "✔";
+position: absolute;
+top: -3px;
+left: 2px;
+font-size: 12px;
+color: #000;
+font-weight: bold;
+}
+.cheat-item.active {
+background: rgba(0, 123, 255, 0.2) !important;
+box-shadow: 0 0 12px rgba(0, 123, 255, 0.6);
+}
+.cheat-icon {
+font-size: 16px;
+width: 22px;
+text-align: center;
+}
+
+/* Halaman Aktivasi */
+.result { display: none; }
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 18px;
+background: #111;
+border-radius: 8px;
+overflow: hidden;
+font-size: 13px;
+}
+table th, table td {
+border: 1px solid #333;
+padding: 8px;
+text-align: left;
+}
+table th {
+background: #222;
+font-weight: 600;
+color: #00b0ff; /* Blue header text */
+}
+.aktif {
+color: #00ff80;
+font-weight: bold;
+}
+.success {
+margin-top: 18px;
+font-weight: bold;
+font-size: 15px;
+color: #00b0ff; /* Blue success text */
+text-shadow: 0 0 8px rgba(0, 123, 255, 0.7);
+}
+
+/* Loading */
+.loading {
+display: none;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 12px;
+}
+.progress-box {
+width: 90%;
+background: #111;
+border-radius: 8px;
+overflow: hidden;
+height: 20px;
+margin-top: 10px;
+border: 1px solid #333;
+}
+.progress-bar {
+width: 0%;
+height: 100%;
+background: linear-gradient(90deg, #00b0ff, #0091ea); /* Blue progress bar */
+transition: width 0.2s;
+}
+.progress-text {
+margin-top: 8px;
+font-size: 14px;
+font-weight: bold;
+color: #00b0ff; /* Blue progress text */
+}
+</style>
+</head>
+<body>
+<!-- Halaman Form -->
+<div class="container" id="formPage">
+<div class="logo">RABBIT77 </div>
+<input type="text" id="username" placeholder="Masukkan Username/ID" oninput="cekForm()">
+
+<div class="cheats">
+<label class="cheat-item"><input type="checkbox" value="Gates of Olympus 1000" onchange="toggleCheat(this)"> <span class="cheat-icon">⚡</span> Gates of Olympus 1000</label>
+<label class="cheat-item"><input type="checkbox" value="Starlight Princess" onchange="toggleCheat(this)"> <span class="cheat-icon">✨</span> Starlight Princess</label>
+<label class="cheat-item"><input type="checkbox" value="Mahjong Ways 1" onchange="toggleCheat(this)"> <span class="cheat-icon">🀄</span> Mahjong Ways 1</label>
+<label class="cheat-item"><input type="checkbox" value="Mahjong Ways 2" onchange="toggleCheat(this)"> <span class="cheat-icon">🧧</span> Mahjong Ways 2</label>
+<label class="cheat-item"><input type="checkbox" value="Sweet Bonanza 1000" onchange="toggleCheat(this)"> <span class="cheat-icon">🍬</span> Sweet Bonanza 1000</label>
+<label class="cheat-item"><input type="checkbox" value="Mahjong Wins 3" onchange="toggleCheat(this)"> <span class="cheat-icon">🎴</span> Mahjong Wins 3</label>
+<label class="cheat-item"><input type="checkbox" value="Wild West Gold" onchange="toggleCheat(this)"> <span class="cheat-icon">🤠</span> Wild West Gold</label>
+<label class="cheat-item"><input type="checkbox" value="5 Lion Megaways" onchange="toggleCheat(this)"> <span class="cheat-icon">🦁</span> 5 Lion Megaways</label>
+</div>
+
+<button id="btnAktif" onclick="aktivasi()" disabled>Aktivasi</button>
+</div>
+
+<!-- Halaman Loading -->
+<div class="container loading" id="loadingPage">
+<div class="logo">RABBIT77 </div>
+<p>Memproses aktivasi cheat...</p>
+<div class="progress-box">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+<div class="progress-text" id="progressText">0%</div>
+</div>
+
+<!-- Halaman Result -->
+<div class="container result" id="resultPage">
+<div class="logo">RABBIT77 </div>
+<p id="resUser"></p>
+<table id="cheatTable">
+<tr><th>GAME PRAGMATICPLAY</th><th>AKTIVASI</th></tr>
+</table>
+<div class="success">CHEAT SUDAH AKTIF SELAMAT BERMAIN</div>
+</div>
+
+<script>
+function cekForm() {
+const user = document.getElementById('username').value.trim();
+const ceklist = document.querySelectorAll('.cheats input[type="checkbox"]:checked');
+document.getElementById('btnAktif').disabled = !(user && ceklist.length > 0);
+}
+
+function toggleCheat(el) {
+cekForm();
+const parent = el.closest('.cheat-item');
+if (el.checked) {
+parent.classList.add("active");
+} else {
+parent.classList.remove("active");
+}
+}
+
+function aktivasi() {
+const user = document.getElementById('username').value.trim();
+const cheatsDipilih = document.querySelectorAll('.cheats input[type="checkbox"]:checked');
+const tabel = document.getElementById('cheatTable');
+
+tabel.innerHTML = '<tr><th>GAME PRAGMATICPLAY</th><th>AKTIVASI</th></tr>';
+
+cheatsDipilih.forEach(c => {
+const row = tabel.insertRow();
+row.insertCell(0).innerText = c.value;
+row.insertCell(1).innerHTML = '<span class="aktif">AKTIF</span>';
+});
+
+document.getElementById('resUser').innerText = "Username : " + user;
+
+document.getElementById('formPage').style.display = "none";
+document.getElementById('loadingPage').style.display = "flex";
+
+let progress = 0;
+const bar = document.getElementById("progressBar");
+const text = document.getElementById("progressText");
+
+const interval = setInterval(() => {
+progress++;
+bar.style.width = progress + "%";
+text.innerText = progress + "%";
+
+if (progress >= 100) {
+clearInterval(interval);
+setTimeout(() => {
+document.getElementById('loadingPage').style.display = "none";
+document.getElementById('resultPage').style.display = "block";
+}, 400);
+}
+}, 30);
+}
+</script>
+</body>
+</html>
